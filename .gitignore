@@ -1,0 +1,4 @@
+# Jupyter and Python extras
+.ipynb_checkpoints/
+__pycache__/
+_to_delete/
