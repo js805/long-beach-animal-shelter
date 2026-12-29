@@ -68,4 +68,4 @@ long-beach-animal-shelter/
 
 This started as an exploration I did in a UW data science course (IMT 573). I reorganized that work around one decision and added the recommendation and next steps. All of the code is code I wrote for that course work.
 
-I used Claude (Anthropic) to help restructure the notebook around the decision, and to draft the write-ups and this README from my original notes. The analysis, code and conclusions are my own.
+I used Claude (Anthropic) to help restructure the notebook around the decision, and to write this README from my original notes. The analysis, code and conclusions are my own.
